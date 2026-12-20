@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "date": "2026-12-20",
+  "chapters": 20,
+  "coverIcon": "assets/whitepaper.svg",
+  "contentsEntries": 20,
+  "hanCharacters": 12689,
+  "figures": 20,
+  "prompts": 23,
+  "sourceUrls": 14,
+  "htmlBytes": 772296,
+  "sections": [
+    {
+      "title": "从三个入口开始",
+      "id": "task-1",
+      "file": "01.md"
+    },
+    {
+      "title": "选对账号和工作空间",
+      "id": "task-2",
+      "file": "02.md"
+    },
+    {
+      "title": "写清第一条任务",
+      "id": "task-3",
+      "file": "03.md"
+    },
+    {
+      "title": "读取和保存本地文件",
+      "id": "task-4",
+      "file": "04.md"
+    },
+    {
+      "title": "读计划，跟进任务",
+      "id": "task-5",
+      "file": "05.md"
+    },
+    {
+      "title": "把口述写成展签",
+      "id": "task-6",
+      "file": "06.md"
+    },
+    {
+      "title": "复算展签用纸",
+      "id": "task-7",
+      "file": "07.md"
+    },
+    {
+      "title": "校对六件展品的编号",
+      "id": "task-8",
+      "file": "08.md"
+    },
+    {
+      "title": "查证馆藏资料中的年份",
+      "id": "task-9",
+      "file": "09.md"
+    },
+    {
+      "title": "做一页志愿者讲解卡",
+      "id": "task-10",
+      "file": "10.md"
+    },
+    {
+      "title": "用大纲搭建演示文稿",
+      "id": "task-11",
+      "file": "11.md"
+    },
+    {
+      "title": "为旧物展做主视觉",
+      "id": "task-12",
+      "file": "12.md"
+    },
+    {
+      "title": "规划十五秒短片",
+      "id": "task-13",
+      "file": "13.md"
+    },
+    {
+      "title": "预览手机展览页",
+      "id": "task-14",
+      "file": "14.md"
+    },
+    {
+      "title": "在浏览器里暂停与接管",
+      "id": "task-15",
+      "file": "15.md"
+    },
+    {
+      "title": "从飞书里查筹展决定",
+      "id": "task-16",
+      "file": "16.md"
+    },
+    {
+      "title": "用技能和连接器",
+      "id": "task-17",
+      "file": "17.md"
+    },
+    {
+      "title": "让工作伙伴分工协作",
+      "id": "task-18",
+      "file": "18.md"
+    },
+    {
+      "title": "安排定时回顾",
+      "id": "task-19",
+      "file": "19.md"
+    },
+    {
+      "title": "找不到入口或任务失败",
+      "id": "task-20",
+      "file": "20.md"
+    }
+  ]
+}
