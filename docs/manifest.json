@@ -2,13 +2,13 @@
   "version": "1.0",
   "date": "2026-12-20",
   "chapters": 20,
-  "coverIcon": "assets/whitepaper.svg",
+  "coverIcon": "assets/brand.svg",
   "contentsEntries": 20,
-  "hanCharacters": 12689,
+  "hanCharacters": 12695,
   "figures": 20,
   "prompts": 23,
   "sourceUrls": 14,
-  "htmlBytes": 772296,
+  "htmlBytes": 852341,
   "sections": [
     {
       "title": "从三个入口开始",

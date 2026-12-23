@@ -11,6 +11,9 @@ book=json.loads(read('book.json'))
 manifest=json.loads(read('manifest.json'))
 md=read(name+'.md')
 assert len(book['chapters'])==manifest['chapters']==20
+assert manifest['coverIcon']=='assets/brand.svg'
+icon=(root/manifest['coverIcon']).read_bytes()
+assert base64.b64encode(icon).decode() in html and 'assets/brand.svg' in md
 assert manifest['figures']==20 and manifest['prompts']==html.count('class="prompt"')
 assert '<!--FIG-->' not in html+md and '/Users/' not in html+md
 assert not re.search(r'(?:src|href)="(?:file:|assets/|practice/)',html)
@@ -43,7 +46,7 @@ for i,c in enumerate(book['chapters'],1):
  ET.parse(root/f'assets/guide-{i:02}.svg')
 for path in re.findall(r'\]\(((?:assets|practice)/[^)]+)\)',md):assert (root/path).is_file(),path
 with zipfile.ZipFile(root/'可编辑稿与配图.zip') as z:
- assert z.testzip() is None and len(z.namelist())==25
+ assert z.testzip() is None and len(z.namelist())==26
  assert all(z.read(n)==(root/n).read_bytes() for n in z.namelist())
 assert manifest['prompts']==23 and 'class="prompt example"' not in html
 assert all(s in read('practice/06-口述摘记.txt') for s in ['右侧旋钮','出借人','晚饭后','只可匿名','未核实'])
